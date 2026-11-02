@@ -26,7 +26,7 @@ header:
 
 10/12/2026 (Upcoming) - A new global sea ice emulator and the path toward fully data-driven coupled climate modeling. *AGU Annual Meeting 2026, San Francisco, USA*.
 
-27/10/2026 (Upcoming) - Advancing sea ice simulations in the age of machine learning. *Polar Amplification Model Intercomparison Project (PAMIP) Webinar*.
+27/10/2026 - Advancing sea ice simulations in the age of machine learning. *Polar Amplification Model Intercomparison Project (PAMIP) Webinar*.
 
 24/06/2026 - A new global sea ice emulator and the path toward fully data-driven coupled climate modelling. *Observational Requirements in the Context of AI prediction systems for Sea ice (ORCAS) Webinar*.
 
